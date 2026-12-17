@@ -1,8 +1,8 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="https://user-images.githubusercontent.com/61057666/169029838-74df663d-2e62-4d77-bdff-b43f7d63f00f.png" width="100%" alt="banner" />
+<img src="./docs/banner.png" width="100%" alt="banner" />
 
-# Hi, I'm Aditya Nandan 👋
+# Hi, I'm Aditya Nandan ðŸ‘‹
 
 <a href="https://github.com/adityanandancse">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer;Building+ERPs%2C+B2B+apps+%26+shop-floor+tools;React+%E2%80%A2+TypeScript+%E2%80%A2+Supabase+%E2%80%A2+Cloudflare" alt="Typing SVG" />
@@ -21,19 +21,19 @@
 
 ---
 
-## 👨🏻‍💻 About Me
+## ðŸ‘¨ðŸ»â€ðŸ’» About Me
 
-- 🛠️ **Lead Software Engineer** at Good Omen Ventures — building an ERP, a B2B fabric catalogue and shop-floor apps for a fashion & textile business
-- 🚀 **Founder** of Aditeraction — a studio for side projects and experiments
-- 🎓 B.Tech CSE, 2024
-- 🔭 Open to **SDE / FDE / Founder's Office** roles
-- 🌱 Love sharing resources and helping people get into tech
-- ✍️ Off-screen: rap, poetry and reading journals
-- 📫 Reach me at **cse.adityanandan@gmail.com**
+- ðŸ› ï¸ **Lead Software Engineer** at Good Omen Ventures â€” building an ERP, a B2B fabric catalogue and shop-floor apps for a fashion & textile business
+- ðŸš€ **Founder** of Aditeraction â€” a studio for side projects and experiments
+- ðŸŽ“ B.Tech CSE, 2024
+- ðŸ”­ Open to **SDE / FDE / Founder's Office** roles
+- ðŸŒ± Love sharing resources and helping people get into tech
+- âœï¸ Off-screen: rap, poetry and reading journals
+- ðŸ“« Reach me at **cse.adityanandan@gmail.com**
 
 ---
 
-## 🧰 Tech Stack
+## ðŸ§° Tech Stack
 
 <div align="center">
 
@@ -49,7 +49,7 @@
 
 ---
 
-## 📌 Featured Projects
+## ðŸ“Œ Featured Projects
 
 <div align="center">
 
@@ -64,14 +64,14 @@
 
 | Project | What it is |
 | :-- | :-- |
-| 🧩 [**LeetCode POTD**](https://github.com/adityanandancse/Leetcode) | Daily Problem of the Day solutions in C++ and Java — clean, efficient, documented |
-| ⚡ [**30 Days of JavaScript**](https://github.com/adityanandancse/30-Days-of-Javascript-Leetcode) | Solutions to LeetCode's 30 Days of JS — contributions welcome |
-| 🎓 [**Free Courses with Certificates**](https://free-courses-with-certificates.netlify.app/) | Curated list of free courses that award certificates |
-| 💰 [**FD Calculator**](https://github.com/adityanandancse/FD-Calculator-JS) | Fixed-deposit calculator in JavaScript — open for UI/UX and feature PRs |
+| ðŸ§© [**LeetCode POTD**](https://github.com/adityanandancse/Leetcode) | Daily Problem of the Day solutions in C++ and Java â€” clean, efficient, documented |
+| âš¡ [**30 Days of JavaScript**](https://github.com/adityanandancse/30-Days-of-Javascript-Leetcode) | Solutions to LeetCode's 30 Days of JS â€” contributions welcome |
+| ðŸŽ“ [**Free Courses with Certificates**](https://free-courses-with-certificates.netlify.app/) | Curated list of free courses that award certificates |
+| ðŸ’° [**FD Calculator**](https://github.com/adityanandancse/FD-Calculator-JS) | Fixed-deposit calculator in JavaScript â€” open for UI/UX and feature PRs |
 
 ---
 
-## 📊 GitHub Stats
+## ðŸ“Š GitHub Stats
 
 <div align="center">
 
@@ -88,7 +88,7 @@
 
 <div align="center">
 
-⭐ If something here helped you, a star goes a long way!
+â­ If something here helped you, a star goes a long way!
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=100&section=footer" width="100%" />
 
