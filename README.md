@@ -35,7 +35,7 @@
 | ✏️ [**Sketch to System**](https://github.com/adityanandancse/Sketch-to-System) | My portfolio: from first sketch to shipped system. [Live ↗](https://aditya.aditeraction.com) | Next.js · Three.js · GSAP |
 | 🔐 [**Encrypted QR**](https://github.com/adityanandancse/encrypt-decryptqr) | Encrypt and decrypt QR codes in the browser with AES-GCM. [Live ↗](https://encrypt-decryptqr.vercel.app) | Next.js · Web Crypto |
 | 🌐 [**Aditeraction**](https://github.com/adityanandancse/Aditeraction) | Studio website, edge-rendered with a Markdown blog. [Live ↗](https://aditeraction.com) | TanStack Start · Cloudflare Workers |
-| 🛍️ [**AB 2026 theme**](https://github.com/adityanandancse/AB-2026-theme) | Custom Shopify theme for a couture label, with bespoke Liquid sections | Shopify · Liquid |
+| ⚙️ [**Sheets → Calendar**](https://github.com/adityanandancse/sheets-calendar-sync-automation) | Google Apps Script that turns spreadsheet rows into Calendar events with 7-day and 3-day delivery reminders | Apps Script · Google Sheets · Calendar |
 
 > 🔒 The production ERP is private client work. Happy to walk through its architecture in an interview.
 
